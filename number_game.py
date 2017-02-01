@@ -1,8 +1,11 @@
 import random
-number = random.randint(1, 10)
-print("i think of number 1 to 10")
-guess = input("what is my number ")
+number = random.randint(1, 100)
+print("guess number 1 to 100")
+guess = input("what number ")
 if int(guess) == number:
-    print("you are right")
+    print("very good")
+elif int(guess) > number:
+    print("too big")
 else:
-    print("wrong it was " + str(number))
+    print("too small")
+print("number was " + str(number))
