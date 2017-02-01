@@ -1,7 +1,7 @@
 import time
-seconds = input("how many seconds ")
-print("timer starting")
+seconds = input("enter seconds ")
+print("timer for " + seconds + " seconds")
 for i in range(int(seconds), 0, -1):
-    print(i)
+    print(str(i) + " seconds left")
     time.sleep(1)
-print("time is up")
+print("TIME UP")
