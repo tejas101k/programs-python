@@ -1,4 +1,7 @@
 import random
-input("press enter to roll dice ")
-dice = random.randint(1, 6)
-print("dice shows " + str(dice))
+while True:
+    roll = input("roll dice y/n ")
+    if roll == "n":
+        break
+    dice = random.randint(1, 6)
+    print("dice shows " + str(dice))
