@@ -1,12 +1,14 @@
 import random
 number = random.randint(1, 100)
-print("i have secret number")
+tries = 0
+print("number guessing game")
 while True:
-    guess = input("guess number ")
+    tries = tries + 1
+    guess = input("your guess ")
     if int(guess) == number:
-        print("you win")
+        print("you win in " + str(tries) + " tries")
         break
     elif int(guess) > number:
-        print("too big")
+        print("go down")
     else:
-        print("too small")
+        print("go up")
