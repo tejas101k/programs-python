@@ -9,3 +9,4 @@ elif bmi < 25:
     print("you are good")
 else:
     print("you are fat")
+
