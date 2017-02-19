@@ -1,4 +1,5 @@
-money = input("enter rupees ")
+print("money converter")
+rupees = input("enter rupees ")
 rate = 0.012
-dollars = int(money) * rate
-print(money + " rupees = " + str(dollars) + " dollars")
+dollars = float(rupees) * rate
+print(rupees + " rupees = " + str(dollars) + " dollars")
