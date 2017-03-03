@@ -1,6 +1,9 @@
-word = "cat"
-guess = input("guess the word ")
+import random
+words = ["cat", "dog", "rat"]
+word = random.choice(words)
+print("guess animal with 3 letters")
+guess = input("what animal ")
 if guess == word:
-    print("you win")
+    print("very good")
 else:
-    print("wrong word")
+    print("no it was " + word)
