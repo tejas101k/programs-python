@@ -1,7 +1,8 @@
 import random
-letters = "abcdefgh"
-numbers = "1234"
+letters = "abcdefghijklmnop"
+numbers = "12345678"
+length = input("how long password ")
 password = ""
-for i in range(6):
+for i in range(int(length)):
     password = password + random.choice(letters + numbers)
-print("password " + password)
+print("your new password is " + password)
