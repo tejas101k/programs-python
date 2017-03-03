@@ -1,6 +1,7 @@
 import random
-letters = "abcd"
+letters = "abcdefgh"
+numbers = "1234"
 password = ""
-for i in range(4):
-    password = password + random.choice(letters)
-print("your password is " + password)
+for i in range(6):
+    password = password + random.choice(letters + numbers)
+print("password " + password)
