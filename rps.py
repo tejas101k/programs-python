@@ -4,7 +4,7 @@ player_wins = 0
 computer_wins = 0
 while True:
     computer = random.choice(choices)
-    player = input("your choice ")
+    player = input("enter choice ")
     if player == "quit":
         break
     print("you " + player + " computer " + computer)
