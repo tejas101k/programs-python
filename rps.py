@@ -1,9 +1,16 @@
 import random
-choices = ["rock", "paper"]
+choices = ["rock", "paper", "scissors"]
 computer = random.choice(choices)
-player = input("rock or paper ")
-print("computer chose " + computer)
+player = input("rock paper scissors ")
+print("you " + player)
+print("computer " + computer)
 if player == computer:
-    print("same")
+    print("tie")
+elif player == "rock" and computer == "scissors":
+    print("you win")
+elif player == "paper" and computer == "rock":
+    print("you win")
+elif player == "scissors" and computer == "paper":
+    print("you win")
 else:
-    print("different")
+    print("computer wins")
