@@ -1,15 +1,18 @@
+import random
+questions = [
+    {"question": "what is 2+3", "answer": "5"},
+    {"question": "what is 6-2", "answer": "4"},
+    {"question": "what is 3+1", "answer": "4"},
+    {"question": "what is 5-3", "answer": "2"}
+]
 score = 0
-print("math quiz")
-answer1 = input("what is 2+3 ")
-if answer1 == "5":
-    print("correct")
-    score = score + 1
-else:
-    print("wrong answer")
-answer2 = input("what is 4-1 ")
-if answer2 == "3":
-    print("correct")
-    score = score + 1
-else:
-    print("wrong answer")
-print("you got " + str(score) + " out of 2")
+print("random math quiz")
+for i in range(3):
+    q = random.choice(questions)
+    answer = input(q["question"] + " ")
+    if answer == q["answer"]:
+        print("good")
+        score = score + 1
+    else:
+        print("no correct answer is " + q["answer"])
+print("final score " + str(score) + " out of 3")
