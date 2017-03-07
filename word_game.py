@@ -1,3 +1,4 @@
+print("word guessing game")
 import random
 words = ["apple", "mango", "grape"]
 word = random.choice(words)
