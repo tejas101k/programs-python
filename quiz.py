@@ -6,7 +6,7 @@ questions = [
     {"question": "what is 5-3", "answer": "2"}
 ]
 score = 0
-print("random math quiz")
+print("random simple quiz")
 for i in range(3):
     q = random.choice(questions)
     answer = input(q["question"] + " ")
