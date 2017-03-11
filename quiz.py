@@ -16,3 +16,4 @@ for i in range(3):
     else:
         print("no correct answer is " + q["answer"])
 print("final score " + str(score) + " out of 3")
+print("all games ready")
