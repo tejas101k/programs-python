@@ -4,3 +4,4 @@ for i in range(3):
     total = total + int(price)
 print("bill is", total)
 
+
