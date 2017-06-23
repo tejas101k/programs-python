@@ -6,3 +6,4 @@ print("bill is", total)
 
 
 
+
