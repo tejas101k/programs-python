@@ -5,8 +5,8 @@ for i in range(3):
     b = random.randint(1, 5)
     guess = input("what is " + str(a) + " + " + str(b) + " ")
     if int(guess) == a + b:
-        print("right")
+        print("good")
         score = score + 1
     else:
-        print("wrong")
-print("your score is " + str(score))
+        print("wrong answer")
+print("score = " + str(score))
