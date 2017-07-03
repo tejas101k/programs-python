@@ -1,6 +1,8 @@
+import random
 colors = ["red", "green", "blue", "yellow"]
+answer = random.choice(colors)
 guess = input("guess color ")
-if guess in colors:
+if guess == answer:
     print("right color")
 else:
-    print("wrong")
+    print("wrong it was " + answer)
