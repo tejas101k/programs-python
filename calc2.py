@@ -1,11 +1,13 @@
+print("simple calculator")
 a = input("first number ")
 b = input("second number ")
-op = input("add or minus ")
+op = input("add minus multiply ")
 if op == "add":
     result = int(a) + int(b)
-    print("answer is " + str(result))
 elif op == "minus":
     result = int(a) - int(b)
-    print("answer is " + str(result))
+elif op == "multiply":
+    result = int(a) * int(b)
 else:
-    print("unknown operation")
+    result = "error"
+print("answer is " + str(result))
