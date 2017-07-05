@@ -2,6 +2,10 @@ a = input("first number ")
 b = input("second number ")
 op = input("add or minus ")
 if op == "add":
-    print(int(a) + int(b))
+    result = int(a) + int(b)
+    print("answer is " + str(result))
 elif op == "minus":
-    print(int(a) - int(b))
+    result = int(a) - int(b)
+    print("answer is " + str(result))
+else:
+    print("unknown operation")
