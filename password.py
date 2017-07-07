@@ -1,6 +1,6 @@
 secret = "hello"
 guess = input("enter password ")
 if guess == secret:
-    print("correct")
+    print("access granted")
 else:
-    print("wrong")
+    print("access denied")
