@@ -1,3 +1,7 @@
 name = input("enter name ")
 animal = input("favorite animal ")
-print(name + " has a " + animal)
+color = input("favorite color ")
+print("story time")
+print(name + " has a " + color + " " + animal)
+print("they are best friends")
+print("the end")
